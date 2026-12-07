@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="232" viewBox="0 0 560 232">
+  <g fill="none" stroke="#aa8a52">
+    <path d="M75 199h410m-392-20h374m-363-98h352" opacity=".65" stroke-dasharray="3 5"/>
+    <path d="M106 102h16m-8-8v16m330 51h16m-8-8v16m-19-91h10m-5-5v10" stroke-linecap="round"/>
+  </g>
+  <rect x="149" y="58" width="263" height="135" rx="14" fill="#dbba7c" opacity=".66"/>
+  <rect x="137" y="48" width="263" height="135" rx="14" fill="#fff5dc" stroke="#664e2d" stroke-width="2"/>
+  <path d="M137 77h263" stroke="#664e2d" stroke-width="1.5"/>
+  <g fill="#c6a069">
+    <circle cx="153" cy="63" r="3"/><circle cx="164" cy="63" r="3"/><circle cx="175" cy="63" r="3"/>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none">
+    <path d="m160 95 6 6-6 6m14 0h8M160 136l6 6-6 6" stroke="#664e2d"/>
+    <path d="M194 102h162m-162 17h118m-136 23h86" stroke="#ae8d53"/>
+  </g>
+  <rect x="272" y="134" width="7" height="15" rx="2" fill="#6d5533"/>
+  <path d="M372 138c0 12-6 18-18 18 12 0 18 6 18 18 0-12 6-18 18-18-12 0-18-6-18-18Z" fill="#dab16e"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="232" viewBox="0 0 560 232">
+  <g fill="none" stroke="#829171" stroke-width="1">
+    <path d="M75 186h409m-343 15h280M144 182l92-24h102l94 24m-230 11 77-37m75 37-77-37" opacity=".8"/>
+    <path d="M158 151V50h242v101" stroke-dasharray="3 5"/>
+    <path d="M341 150c32-1 48-15 52-41 5-28-12-47-40-45" stroke="#64784a" stroke-dasharray="3 5" stroke-width="2"/>
+    <path d="m349 64 9-5m-9 5 9 5" stroke="#64784a" stroke-width="2"/>
+  </g>
+  <ellipse cx="273" cy="182" rx="111" ry="15" fill="#cbd3b2" opacity=".72"/>
+  <path d="M239 171V153l-21-46 46-40 62 24 20 24" fill="none" stroke="#354129" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M239 170v-17l-21-46 46-40 62 24 20 24" fill="none" stroke="#a9b980" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m347 117 9 11 11 5m-7-10 11 2m-13 6 3 10" fill="none" stroke="#354129" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#e1e9be" stroke="#354129" stroke-width="2">
+    <circle cx="238" cy="150" r="13"/><circle cx="218" cy="107" r="14"/><circle cx="264" cy="67" r="14"/><circle cx="326" cy="91" r="11"/>
+  </g>
+  <path d="M216 174h44v10h-44z" fill="#a9b980" stroke="#354129" stroke-width="2"/>
+  <rect x="208" y="181" width="61" height="7" rx="3" fill="#354129"/>
+  <g fill="#596b45" font-family="monospace" font-size="9" letter-spacing="1">
+    <text x="169" y="64">JOINTS</text><text x="367" y="169">PATH</text>
+  </g>
+</svg>

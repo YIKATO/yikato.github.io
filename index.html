@@ -1,62 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>范许一</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-      background: #f6f5f2;
-      color: #1f1f1f;
-      line-height: 1.7;
-    }
-    main {
-      max-width: 640px;
-      margin: 0 auto;
-      padding: 72px 24px;
-    }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 36px;
-      font-weight: 650;
-    }
-    .role {
-      margin: 0 0 28px;
-      color: #5c5c5c;
-    }
-    section {
-      margin-top: 28px;
-    }
-    h2 {
-      margin: 0 0 8px;
-      font-size: 15px;
-      letter-spacing: 0.04em;
-      color: #6b6b6b;
-    }
-    a {
-      color: #0b57d0;
-    }
-  </style>
+  <meta name="description" content="范许一的个人主页，收录机械臂仿真、语言模型和数据分析的小实验。">
+  <meta name="theme-color" content="#f7f5eb">
+  <title>范许一 · 个人工作台</title>
+  <link rel="icon" href="./assets/images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/site.css">
 </head>
 <body>
-  <main>
-    <h1>范许一</h1>
-    <p class="role">在校学生，正在寻找实习</p>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header frame" id="top">
+    <a class="wordmark" href="#top">
+      <img src="./assets/images/mark.svg" width="36" height="36" alt="">
+      <span>范许一<span class="wordmark-divider" aria-hidden="true"> / </span><span class="wordmark-note" lang="en">FIELD NOTES</span></span>
+    </a>
+    <nav aria-label="页面导航">
+      <a href="#projects">项目</a>
+      <a href="#notes">随记</a>
+      <a class="nav-contact" href="#contact">联系 <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-    <section>
-      <h2>简介</h2>
-      <p>
-        在校期间多次获得专业奖学金，担任过院学生会主席。熟悉数据结构、机器学习算法和 VLA 相关知识，具备一定编程能力，并习惯使用人工智能辅助编程。正在学习 SQL 与大模型知识工程。英语通过六级，雅思 6.0。
-      </p>
+  <main id="main" tabindex="-1">
+    <!-- 自我介绍：只写确认可公开的内容。 -->
+    <section class="hero frame" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span lang="en">A PERSONAL WORKBENCH</span></p>
+        <h1 id="intro-title">你好，我是<br><span class="highlight">范许一<span class="hero-period">。</span></span></h1>
+        <p class="hero-description">我在读数据科学与大数据技术。做过的实验里，有在仿真里动起来的机械臂，也有会接着讲故事的文字游戏。</p>
+        <div class="hero-links">
+          <a class="button button-dark" href="#projects">看看我做了什么 <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://github.com/YIKATO" lang="en">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <div class="art-label" aria-hidden="true"><span><i></i> FIG. 01</span><span>THE WORKBENCH</span></div>
+        <img src="./assets/images/workbench.svg" width="640" height="480" alt="" fetchpriority="high">
+        <figcaption class="art-caption"><span><b aria-hidden="true">✳</b> 把好奇心做成小实验</span><span lang="en" aria-hidden="true">YIKATO / 001</span></figcaption>
+      </figure>
     </section>
 
-    <section>
-      <h2>联系方式</h2>
-      <p>邮箱：<a href="fanxuyi995@gmail.com">fanxuyi995@gmail.com</a></p>
-      <p>GitHub：<a href="https://github.com/YIKATO">https://github.com/YIKATO</a></p>
+    <!-- 项目：复制一个 article 即可添加项目。图片可省略，见 README。 -->
+    <section class="projects frame" id="projects" aria-labelledby="projects-title">
+      <header class="section-header">
+        <div>
+          <p class="eyebrow"><span class="section-number">01</span><span lang="en">SELECTED PROJECTS</span></p>
+          <h2 id="projects-title">做过的小实验<span class="section-period">.</span></h2>
+        </div>
+        <p>从机械臂到影评，记录几个动手试过的点子。配图为示意。</p>
+      </header>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-visual visual-aubo">
+            <p class="visual-index" aria-hidden="true"><span>01</span><span>ROBOT SIMULATION</span></p>
+            <img src="./assets/images/project-aubo.svg" width="560" height="232" alt="" loading="lazy">
+          </div>
+          <div class="project-copy">
+            <p class="project-meta"><time datetime="2025-09">2025.09</time>–<time datetime="2026-02">2026.02</time><span>机器人仿真</span></p>
+            <h3>AUBO 机械臂仿真</h3>
+            <p>用 Genesis 复现六轴工业机械臂，做多关节控制和轨迹规划，再把整个运动过程渲染成三维画面。</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-pi">
+            <p class="visual-index" aria-hidden="true"><span>02</span><span>VISION / LANGUAGE / ACTION</span></p>
+            <img src="./assets/images/project-pi.svg" width="560" height="232" alt="" loading="lazy">
+          </div>
+          <div class="project-copy">
+            <p class="project-meta"><time datetime="2026-02">2026.02</time>–<time datetime="2026-06">2026.06</time><span>具身智能</span></p>
+            <h3>π0 / π0.5 模型复现</h3>
+            <p>在本地搭起视觉—语言—动作模型的推理流程，看看通用机器人策略在工业机械臂仿真里怎么控制动作。</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-story">
+            <p class="visual-index" aria-hidden="true"><span>03</span><span>INTERACTIVE FICTION</span></p>
+            <img src="./assets/images/project-story.svg" width="560" height="232" alt="" loading="lazy">
+          </div>
+          <div class="project-copy">
+            <p class="project-meta"><time datetime="2024-03">2024.03</time>–<time datetime="2024-05">2024.05</time><span>文本生成</span></p>
+            <h3>AIDungeon 文字冒险</h3>
+            <p>复现即时文本生成逻辑。玩家输入下一步行动，语言模型接着写，让剧情在多轮互动里延续下去。</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-reviews">
+            <p class="visual-index" aria-hidden="true"><span>04</span><span>TEXT ANALYSIS</span></p>
+            <img src="./assets/images/project-reviews.svg" width="560" height="232" alt="" loading="lazy">
+          </div>
+          <div class="project-copy">
+            <p class="project-meta"><time datetime="2025-03">2025.03</time>–<time datetime="2025-06">2025.06</time><span>数据分析</span></p>
+            <h3>影评里的情绪</h3>
+            <p>收集并清洗豆瓣电影和烂番茄的影评，比较文字的情感倾向和评分之间的关系。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="notes frame" id="notes" aria-labelledby="notes-title">
+      <header class="section-header">
+        <div>
+          <p class="eyebrow"><span class="section-number">02</span><span lang="en">NOTEBOOK</span></p>
+          <h2 id="notes-title">留个空白<span class="section-period">.</span></h2>
+        </div>
+        <p>给项目之外的文字和照片留一个位置。</p>
+      </header>
+      <!-- 第一条内容确认公开后，用 README 中的随记卡片替换这个空状态。 -->
+      <div class="notes-empty">
+        <svg width="51" height="51" viewBox="0 0 51 51" fill="none" aria-hidden="true">
+          <rect x="11" y="6" width="31" height="39" rx="4" fill="#e1e7b5" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M17 7v37M25 19h10m-10 7h10m-10 7h6M8 16h6m-6 10h6m-6 10h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <h3>这页笔记还空着</h3>
+          <p>目前没有公开的随记或照片。</p>
+        </div>
+        <span class="empty-stamp" lang="en" aria-hidden="true">PAGE 001</span>
+      </div>
+    </section>
+
+    <section class="contact frame" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <p class="eyebrow"><span class="section-number">03</span><span lang="en">SAY HELLO</span></p>
+          <h2 id="contact-title">有空来打个招呼<span>。</span></h2>
+          <p>你可以在 GitHub 上找到我。</p>
+        </div>
+        <a class="button button-light" href="https://github.com/YIKATO">去 GitHub 找我 <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
   </main>
+
+  <footer class="site-footer frame">
+    <p><span aria-hidden="true">✳</span> 范许一 <span class="footer-divider" aria-hidden="true">/</span> 个人工作台</p>
+    <a class="text-link" href="#top">回到顶部 <span aria-hidden="true">↑</span></a>
+  </footer>
 </body>
 </html>
