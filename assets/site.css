@@ -75,6 +75,10 @@ section[id] { scroll-margin-block-start: 24px; }
   gap: clamp(34px, 5.2vw, 82px);
   padding-block: clamp(54px, 6vw, 92px) clamp(58px, 6.4vw, 94px);
 }
+.hero-copy {
+  container-type: inline-size;
+  --intro-size: clamp(3rem, 6.2vw, 6rem);
+}
 .eyebrow {
   display: flex;
   align-items: center;
@@ -86,18 +90,21 @@ section[id] { scroll-margin-block-start: 24px; }
 .status-dot { width: 9px; height: 9px; border-radius: 50%; background: #70864f; box-shadow: 0 0 0 4px #e6ead1; }
 .hero h1 {
   margin-block: 21px 26px;
-  font-size: clamp(3rem, 6.2vw, 6rem);
+  font-size: var(--intro-size);
+  /* The longer greeting is five glyphs wide; size both lines to the text column. */
+  font-size: min(var(--intro-size), 20cqi);
   line-height: 1.12;
   font-weight: 850;
   letter-spacing: -.07em;
 }
-.highlight {
+.hero-greeting, .hero-name { display: block; }
+.hero-name {
   position: relative;
-  display: inline-block;
+  inline-size: max-content;
   isolation: isolate;
   white-space: nowrap;
 }
-.highlight::before {
+.hero-name::before {
   position: absolute;
   z-index: -1;
   inset: auto -2% 5% -2%;
@@ -291,7 +298,8 @@ section[id] { scroll-margin-block-start: 24px; }
   .site-header nav a { padding-inline: 5px; }
   .site-header .nav-contact { gap: 4px; padding-inline: 9px; }
   .hero { grid-template-columns: 1fr; gap: 30px; padding-block-start: 43px; }
-  .hero h1 { font-size: clamp(3.2rem, 11vw, 5.2rem); margin-block: 17px 19px; }
+  .hero-copy { --intro-size: clamp(3.2rem, 11vw, 5.2rem); }
+  .hero h1 { margin-block: 17px 19px; }
   .hero-links { margin-block-start: 19px; }
   .hero-art { box-shadow: 4px 4px 0 #e9e9d8; }
   .section-header { align-items: flex-start; flex-direction: column; margin-block-end: 20px; }
