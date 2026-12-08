@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="范许一的个人主页，收录机械臂仿真、语言模型和数据分析的小实验。">
+  <meta name="description" content="范许一的个人主页：机械臂仿真、语言模型和数据分析的小实验，也记一些大学见闻和随手拍。">
   <meta name="theme-color" content="#f7f5eb">
   <title>范许一 · 个人工作台</title>
   <link rel="icon" href="./assets/images/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/site.css?v=2">
+  <link rel="stylesheet" href="./assets/site.css?v=3">
+  <script src="./assets/note-photos.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
@@ -106,22 +107,117 @@
       <header class="section-header">
         <div>
           <p class="eyebrow"><span class="section-number">02</span><span lang="en">NOTEBOOK</span></p>
-          <h2 id="notes-title">留个空白<span class="section-period">.</span></h2>
+          <h2 id="notes-title">随记<span class="section-period">.</span></h2>
         </div>
-        <p>给项目之外的文字和照片留一个位置。</p>
+        <p>项目之外，记一点平时遇到的小事。</p>
       </header>
-      <!-- 第一条内容确认公开后，用 README 中的随记卡片替换这个空状态。 -->
-      <div class="notes-empty">
-        <svg width="51" height="51" viewBox="0 0 51 51" fill="none" aria-hidden="true">
-          <rect x="11" y="6" width="31" height="39" rx="4" fill="#e1e7b5" stroke="currentColor" stroke-width="1.5"/>
-          <path d="M17 7v37M25 19h10m-10 7h10m-10 7h6M8 16h6m-6 10h6m-6 10h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-        </svg>
-        <div>
-          <h3>这页笔记还空着</h3>
-          <p>目前没有公开的随记或照片。</p>
+      <nav class="notes-nav" aria-label="随记栏目">
+        <a href="#campus">大学见闻</a>
+        <a href="#interests">兴趣爱好</a>
+        <a href="#snapshots">随心抓拍</a>
+        <a href="#learning">学点东西</a>
+      </nav>
+
+      <section class="note-group" id="campus" aria-labelledby="campus-title">
+        <h3 id="campus-title">大学见闻</h3>
+        <h4>海南</h4>
+        <p class="note-empty">暂时还没有海南的记录。</p>
+        <h4>澳门</h4>
+        <div class="notes-grid">
+          <article class="note-card">
+            <div class="note-copy">
+              <p class="note-meta"><time datetime="2025-12-12">2025.12.12</time><span>澳门</span></p>
+              <h5>第一次过圣诞节</h5>
+              <p>第一次过圣诞节。原来圣诞节不只有平安果，但是话说在澳门我没见到送平安果的欸。</p>
+              <p>PS：是不是因为太难吃了。</p>
+              <figure class="note-photo" data-photo="./assets/images/notes/macau/2025-12-12-01.jpg">
+                <figcaption class="photo-pending">圣诞照片待补</figcaption>
+              </figure>
+              <p>当时卫戍协议刚上线呃呃呃，我的阿戈尔是真区啊那个版本。</p>
+              <figure class="note-photo" data-photo="./assets/images/notes/macau/2025-12-12-02.jpg">
+                <figcaption class="photo-pending">游戏截图待补</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="note-card">
+            <div class="note-copy">
+              <p class="note-meta"><time datetime="2025-12-09">2025.12.09</time><span>澳门街头</span></p>
+              <h5>清晨的信号灯</h5>
+              <p>与朋友厮混吼吼吼，直到清晨才回来。</p>
+              <p>感觉信号灯暖暖的，晨光熹微映在琉璃砖上也是暖暖的。</p>
+              <figure class="note-photo" data-photo="./assets/images/notes/macau/2025-12-09.jpg">
+                <figcaption class="photo-pending">照片待补</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="note-card">
+            <div class="note-copy">
+              <p class="note-meta"><time datetime="2025-12-02">2025.12.02</time><span>澳门</span></p>
+              <h5>手撕包菜</h5>
+              <p>第一次从社媒上学会的<strong>手撕包菜</strong>。</p>
+              <p>自己很爱吃所以想试试，味道还可以，至少人吃完健康地活着……</p>
+              <figure class="note-photo" data-photo="./assets/images/notes/macau/2025-12-02.jpg">
+                <figcaption class="photo-pending">照片待补</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="note-card">
+            <div class="note-copy">
+              <p class="note-meta"><time datetime="2025-11-28">2025.11.28</time><span>澳门 · 麦当劳</span></p>
+              <h5>刚刚好的排队号码</h5>
+              <p>只是觉得这个排队号码刚刚好，有点巧。</p>
+              <p>不得不说总感觉澳门的麦麦更好吃。</p>
+              <figure class="note-photo" data-photo="./assets/images/notes/macau/2025-11-28.jpg">
+                <figcaption class="photo-pending">照片待补</figcaption>
+              </figure>
+            </div>
+          </article>
+          <article class="note-card">
+            <div class="note-copy">
+              <p class="note-meta"><time datetime="2025-11-25">2025.11.25</time><span>澳门城市大学</span></p>
+              <h5>不能带电子产品的开卷考</h5>
+              <p>这是一次开卷考试，但是不允许任何电子产品入内5555。所以准备得意外认真吧。</p>
+              <p>现在看来内容还算简单。哦，对了，你怎么知道我这门课满绩。嘻嘻。</p>
+              <figure class="note-photo" data-photo="./assets/images/notes/macau/2025-11-25.jpg">
+                <figcaption class="photo-pending">照片待补</figcaption>
+              </figure>
+            </div>
+          </article>
         </div>
-        <span class="empty-stamp" lang="en" aria-hidden="true">PAGE 001</span>
-      </div>
+      </section>
+
+      <section class="note-group" id="interests" aria-labelledby="interests-title">
+        <h3 id="interests-title">兴趣爱好</h3>
+        <div class="notes-topics">
+          <div class="note-empty"><h4>书籍</h4><p>暂时还没有记录。</p></div>
+          <div class="note-empty"><h4>动漫</h4><p>暂时还没有记录。</p></div>
+          <div class="note-empty"><h4>游戏</h4><p>暂时还没有记录。</p></div>
+        </div>
+      </section>
+
+      <section class="note-group" id="snapshots" aria-labelledby="snapshots-title">
+        <h3 id="snapshots-title">随心抓拍</h3>
+        <div class="notes-grid">
+          <article class="note-card">
+            <div class="note-copy">
+              <p class="note-meta"><time datetime="2025-12-02">2025.12.02</time><span>澳门城市大学</span></p>
+              <h4>阴天的校园</h4>
+              <p>感觉很有错落感，看着很舒服就拍了一手，那天阴天真的很搭啊。</p>
+              <figure class="note-photo" data-photo="./assets/images/notes/snapshots/2025-12-02.jpg">
+                <figcaption class="photo-pending">照片待补</figcaption>
+              </figure>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="note-group" id="learning" aria-labelledby="learning-title">
+        <h3 id="learning-title">学点东西</h3>
+        <div class="note-empty">
+          <h4>MySQL</h4>
+          <p>暂时还没有学习笔记。</p>
+        </div>
+      </section>
     </section>
 
     <section class="contact frame" id="contact" aria-labelledby="contact-title">

@@ -1,6 +1,6 @@
 # 范许一 · 个人工作台
 
-这是一个不需要构建的 GitHub Pages 静态主页。没有 JavaScript、远程字体、统计脚本或联系表单。
+这是一个不需要构建的 GitHub Pages 静态主页。正文不依赖 JavaScript；一小段脚本会加载已经上传的随记照片。没有远程字体、统计脚本或联系表单。
 
 ## 本地预览
 
@@ -19,20 +19,24 @@ python3 -m http.server 8000 --bind 127.0.0.1
 - **图片**：放在 `assets/images/`，采用短横线英文文件名，优先使用体积较小的 SVG、WebP 或 JPEG。用 `./assets/images/文件名` 引用，填写图片实际宽和高，让页面预留空间。图中有正文没覆盖的信息时填写有意义的 `alt`；纯装饰可留 `alt=""`。公开照片前检查画面内容及 EXIF 等元数据。
 - **样式**：配色、间距、移动端布局集中在 `assets/site.css`。
 
-### 发布第一条随记
+### 上传随记照片
 
-目前 `#notes` 只显示空状态。用下面的结构替换 `.notes-empty`，将小节标题换成例如「随记」，再填写确认可以公开的内容。图片整行可删除，只保留文字也可以。以后复制 `article.note-card` 添加条目。
+先把图片重命名为下表中对应的文件名，然后去 GitHub 打开 [澳门照片目录](https://github.com/YIKATO/yikato.github.io/tree/main/assets/images/notes/macau) 或 [随心抓拍目录](https://github.com/YIKATO/yikato.github.io/tree/main/assets/images/notes/snapshots)，点击 **Add file → Upload files**。选好文件后点击 **Commit changes**，保存到 `main`；等 Pages 部署完成，刷新 [随记](https://yikato.github.io/#notes) 即可。下表已经和条目配对，上传后无需改网页。
 
-```html
-<div class="notes-grid">
-  <article class="note-card">
-    <img src="./assets/images/note-example.webp" width="960" height="540" alt="照片的真实内容" loading="lazy">
-    <div class="note-copy">
-      <h3>随记标题</h3>
-      <p>随记正文。</p>
-    </div>
-  </article>
-</div>
-```
+| 目录 | 条目 | 文件名 |
+| --- | --- | --- |
+| `macau` | 开卷考 | `2025-11-25.jpg` |
+| `macau` | 麦当劳排队号码 | `2025-11-28.jpg` |
+| `macau` | 手撕包菜 | `2025-12-02.jpg` |
+| `macau` | 清晨的信号灯 | `2025-12-09.jpg` |
+| `macau` | 圣诞照片 | `2025-12-12-01.jpg` |
+| `macau` | 卫戍协议游戏截图 | `2025-12-12-02.jpg` |
+| `snapshots` | 阴天的校园 | `2025-12-02.jpg` |
 
-发布前复核新增内容和图片，避免把完整简历、个人联系方式、住址或未经同意的第三方信息放进站点或仓库。
+现有槽位要求实际的 JPEG 格式和小写 `.jpg` 扩展名。如果是 PNG、HEIC 等，请先导出为 JPEG，不能只改后缀。命名用 `YYYY-MM-DD.jpg`；同一目录同一天有多张时，用 `YYYY-MM-DD-01.jpg`、`YYYY-MM-DD-02.jpg` 区分。不同目录同名不冲突。没上传或打不开时，条目只显示「照片待补」等提示。
+
+### 添加新随记
+
+在 `index.html` 的 `#notes` 下更新对应栏目。「海南」「书籍」「动漫」「游戏」和「MySQL」已有空状态，可以用真正的条目替换。复制相应的 `article.note-card`，修改标题、日期和正文；日期的 `<time datetime>` 用 `YYYY-MM-DD`。没有图片时可以省略 `figure`。新日期的照片需要在新条目的 `figure.note-photo` 上设置 `data-photo`（相对路径）；目前只有上表七个文件可直接上传并出现。图片有额外信息时，可把真实的替代文字写到同一个 `figure` 的 `data-alt`。
+
+这里是公开仓库。上传前检查照片里有没有姓名、学号、人脸、二维码、定位等不想公开的内容，也可以先移除 EXIF 中的位置数据。
