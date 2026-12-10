@@ -21,9 +21,22 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ### 添加实验详情页
 
-1. 复制 `experiments/aubo/index.html` 到 `experiments/新实验短名/index.html`。保持目录层级不变，`../../` 返回主页、`../../#projects` 返回首页项目区，`../../assets/` 引用共享资源；这样在站点根路径和仓库子路径下都可用。
-2. 更新页面标题、`description`、正文标题、日期、分类和简介。把「实验记录」下的占位文字替换成可公开的过程或结果。顶部配图可替换或删去；正文里的图片和可选视频有注释示例，把素材和页面放在同一目录，用 `./文件名` 引用。填写图片宽高、替代文字和图注；有视频解说时附字幕，没有视频就保留注释，不显示播放器。
+1. 复制 `experiments/aubo/index.html` 到 `experiments/新实验短名/index.html`。目录名用小写英文字母、数字和短横线；网页标题仍保留原名（如「π0 / π0.5 模型复现」）。保持目录层级不变，`../../` 返回主页、`../../#projects` 返回首页项目区，`../../assets/` 引用共享资源；这样在站点根路径和仓库子路径下都可用。
+2. 更新页面标题、`description`、正文标题、日期、分类和简介。把「实验记录」的占位文字替换成可公开的过程或结果。顶部配图可替换或删去。正文里有图片和视频的注释示例：把素材和页面放在同一目录，按实际文件名修改 `./result.webp`、`./demo.mp4` 等相对路径后再取消注释。填写图片宽高、替代文字和图注；视频有解说时附字幕，没有字幕文件就删去示例的 `<track>`，没有视频就保留注释。
 3. 在首页 `#projects` 中，为对应卡片复制 AUBO 卡片的「查看实验详情」链接，将 `href` 改为 `./experiments/新实验短名/`，并更新 `aria-label` 中的实验名称。本地打开首页，确认能从卡片进入详情，再返回首页项目区。
+
+#### 详情页路径与配图
+
+四张图都沿用本站首页已有的本地 SVG，图注会标明它们是示意图。详情页只链接外部参考资料，不转载或热链外部图片。
+
+| 详情目录 | 本站配图（`assets/images/` 下） | 外部素材取舍 |
+| --- | --- | --- |
+| [`aubo`](experiments/aubo/index.html) | `project-aubo.svg` | [AUBO 手册](https://developer.aubo-robotics.cn/en/hardware/user_manual/robot_arm_i_user_manual.html)要求书面许可才能转载，不使用手册图。 |
+| [`pi0`](experiments/pi0/index.html) | `project-pi.svg` | [π0](https://arxiv.org/abs/2410.24164) 和 [π0.5](https://arxiv.org/abs/2504.16054) 均使用 [arXiv 非独占分发许可](https://info.arxiv.org/help/license/index.html)，未确认图像转载权限，不搬用论文图或官网演示。 |
+| [`ai-dungeon`](experiments/ai-dungeon/index.html) | `project-story.svg` | [Latitude 条款](https://help.aidungeon.com/terms-of-service)保留官方图像和品牌素材的权利，不使用官方界面截图或标志。 |
+| [`review-sentiment`](experiments/review-sentiment/index.html) | `project-reviews.svg` | 按[豆瓣版权声明](https://www.douban.com/about/copyright)和 [Rotten Tomatoes 许可说明](https://www.rottentomatoes.com/help_desk/licensing)，不转载海报、影评截图或平台标志。 |
+
+以后添加第三方图片时，先确认具体文件允许转载，按许可在图注中标注作者、原始来源与许可；若是官方示例，也要明确标为参考资料。
 
 ### 上传随记照片
 
