@@ -53,13 +53,17 @@ python3 -m http.server 8000 --bind 127.0.0.1
 | `snapshots` | 阴天的校园 | `2025-12-02.jpg` |
 | `snapshots` | lakeside park, Zhe Jiang | `2025-12-18-01.jpg`、`2025-12-18-02.jpg`、`2025-12-18-03.jpg` |
 | `snapshots` | Song Cheng, Hang Zhou | `2025-12-19.jpg` |
+| `snapshots` | 2026.01.24（文字待补） | `2026-01-24.jpg` |
+| `snapshots` | 2026.02.20（文字待补） | `2026-02-20.jpg` |
 | `series` | 剧集截图 | `2025-02-04-01.jpg`、`2025-02-04-03.jpg`、`2026-02-04-02.jpg` |
 
-现有槽位要求实际的 JPEG 格式和小写 `.jpg` 扩展名。如果是 PNG、HEIC 等，请先导出为 JPEG，不能只改后缀。命名用 `YYYY-MM-DD.jpg`；同一目录同一天有多张时，用 `YYYY-MM-DD-01.jpg`、`YYYY-MM-DD-02.jpg` 区分。不同目录同名不冲突。没上传或打不开时，条目只显示「照片待补」等提示。
+上表图片要求实际的 JPEG 格式和小写 `.jpg` 扩展名。如果是 PNG、HEIC 等，请先导出为 JPEG，不能只改后缀。命名用 `YYYY-MM-DD.jpg`；同一目录同一天有多张时，用 `YYYY-MM-DD-01.jpg`、`YYYY-MM-DD-02.jpg` 区分。不同目录同名不冲突。使用 `data-photo` 的旧槽位在图片缺失或打不开时会显示「照片待补」；直接使用 `<img>` 的条目请确保文件存在。
 
 ### 添加新随记
 
 在 `index.html` 的 `#notes` 下更新对应栏目。「海南」「书籍」「动漫」「游戏」和「MySQL」已有空状态，可以用真正的条目替换。给剧集补文字时，在 `id="series"` 的卡片中，用真实的剧集记录替换「观剧笔记待补」；缺少剧名和正文时可保留现状。
+
+给仅有照片的抓拍补文字时，按日期找到 `id="snapshot-2026-01-24"` 或 `id="snapshot-2026-02-20"`，用 `<p>正文</p>` 替换「文字待补」。地点未知时无需填写。
 
 新增条目时，复制对应的 `article.note-card`，修改标题、日期和正文；`<time datetime>` 用 `YYYY-MM-DD`。多张图可在 `.note-gallery` 内复制一个 `figure.note-photo`，修改 `<img>` 的相对路径、宽高和替代文字；按素材标注保留真实年份和同日编号。还没有图片时可以省略 `figure`，或沿用旧的 `data-photo` 槽做「待补」提示。未配对的新文件单独上传不会自动出现。维护后用本地预览打开 `/#series` 或 `/#snapshots`，分别确认图片、日期、文字，并检查原有条目是否仍可打开。
 
