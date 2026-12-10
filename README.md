@@ -40,7 +40,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 ### 上传随记照片
 
-先把图片重命名为下表中对应的文件名，然后去 GitHub 打开 [澳门照片目录](https://github.com/YIKATO/yikato.github.io/tree/main/assets/images/notes/macau) 或 [随心抓拍目录](https://github.com/YIKATO/yikato.github.io/tree/main/assets/images/notes/snapshots)，点击 **Add file → Upload files**。选好文件后点击 **Commit changes**，保存到 `main`；等 Pages 部署完成，刷新 [随记](https://yikato.github.io/#notes) 即可。下表已经和条目配对，上传后无需改网页。
+如果要补充或替换下表里已配对的图片，先按表重命名，再打开仓库相应分支里的 [`macau`](assets/images/notes/macau/)、[`snapshots`](assets/images/notes/snapshots/) 或 [`series`](assets/images/notes/series/) 目录，点击 **Add file → Upload files**，然后点击 **Commit changes**。下表已经和条目配对，同路径替换无需改网页；如果要先预览，请提交到预览分支，只有合入 `main` 才会发布到 [随记](https://yikato.github.io/#notes)。
 
 | 目录 | 条目 | 文件名 |
 | --- | --- | --- |
@@ -51,11 +51,16 @@ python3 -m http.server 8000 --bind 127.0.0.1
 | `macau` | 圣诞照片 | `2025-12-12-01.jpg` |
 | `macau` | 卫戍协议游戏截图 | `2025-12-12-02.jpg` |
 | `snapshots` | 阴天的校园 | `2025-12-02.jpg` |
+| `snapshots` | lakeside park, Zhe Jiang | `2025-12-18-01.jpg`、`2025-12-18-02.jpg`、`2025-12-18-03.jpg` |
+| `snapshots` | Song Cheng, Hang Zhou | `2025-12-19.jpg` |
+| `series` | 剧集截图 | `2025-02-04-01.jpg`、`2025-02-04-03.jpg`、`2026-02-04-02.jpg` |
 
 现有槽位要求实际的 JPEG 格式和小写 `.jpg` 扩展名。如果是 PNG、HEIC 等，请先导出为 JPEG，不能只改后缀。命名用 `YYYY-MM-DD.jpg`；同一目录同一天有多张时，用 `YYYY-MM-DD-01.jpg`、`YYYY-MM-DD-02.jpg` 区分。不同目录同名不冲突。没上传或打不开时，条目只显示「照片待补」等提示。
 
 ### 添加新随记
 
-在 `index.html` 的 `#notes` 下更新对应栏目。「海南」「书籍」「动漫」「游戏」和「MySQL」已有空状态，可以用真正的条目替换。复制相应的 `article.note-card`，修改标题、日期和正文；日期的 `<time datetime>` 用 `YYYY-MM-DD`。没有图片时可以省略 `figure`。新日期的照片需要在新条目的 `figure.note-photo` 上设置 `data-photo`（相对路径）；目前只有上表七个文件可直接上传并出现。图片有额外信息时，可把真实的替代文字写到同一个 `figure` 的 `data-alt`。
+在 `index.html` 的 `#notes` 下更新对应栏目。「海南」「书籍」「动漫」「游戏」和「MySQL」已有空状态，可以用真正的条目替换。给剧集补文字时，在 `id="series"` 的卡片中，用真实的剧集记录替换「观剧笔记待补」；缺少剧名和正文时可保留现状。
+
+新增条目时，复制对应的 `article.note-card`，修改标题、日期和正文；`<time datetime>` 用 `YYYY-MM-DD`。多张图可在 `.note-gallery` 内复制一个 `figure.note-photo`，修改 `<img>` 的相对路径、宽高和替代文字；按素材标注保留真实年份和同日编号。还没有图片时可以省略 `figure`，或沿用旧的 `data-photo` 槽做「待补」提示。未配对的新文件单独上传不会自动出现。维护后用本地预览打开 `/#series` 或 `/#snapshots`，分别确认图片、日期、文字，并检查原有条目是否仍可打开。
 
 这里是公开仓库。上传前检查照片里有没有姓名、学号、人脸、二维码、定位等不想公开的内容，也可以先移除 EXIF 中的位置数据。
