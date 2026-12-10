@@ -244,7 +244,61 @@ section[id] { scroll-margin-block-start: 24px; }
 }
 .project-meta span { margin-inline-start: 9px; padding-inline-start: 9px; border-inline-start: 1px solid var(--line); font-family: var(--mono), sans-serif; }
 .project-copy h3, .note-copy h4, .note-copy h5 { margin: 0 0 7px; font-size: clamp(1.25rem, 2.1vw, 1.65rem); line-height: 1.28; }
-.project-copy > p:last-child, .note-copy p { color: var(--muted); }
+.project-copy > p, .note-copy p { color: var(--muted); }
+.project-detail-link { margin-block-start: 16px; }
+
+.experiment-detail {
+  max-width: 1000px;
+  padding-block: clamp(36px, 6vw, 82px);
+}
+.detail-intro {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  align-items: center;
+  gap: clamp(22px, 4vw, 56px);
+}
+.detail-summary h1 {
+  margin-block: 13px 15px;
+  font-size: clamp(2rem, 4.2vw, 3.65rem);
+  line-height: 1.16;
+  font-weight: 830;
+  letter-spacing: -.055em;
+}
+.detail-description {
+  max-width: 36em;
+  margin-block-start: 14px;
+  color: var(--muted);
+  line-height: 1.85;
+}
+.detail-figure, .detail-record {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+}
+.detail-figure img, .detail-media img, video.detail-media {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.detail-figure figcaption, .detail-media figcaption {
+  color: var(--muted);
+  font-size: .85rem;
+}
+.detail-figure figcaption {
+  border-block-start: 1px solid var(--line);
+  padding: 9px 14px;
+  background: var(--card);
+}
+.detail-record {
+  margin-block-start: clamp(22px, 4vw, 46px);
+  padding: clamp(18px, 3vw, 34px);
+  background: var(--card);
+}
+.detail-record h2 { font-size: clamp(1.35rem, 2.5vw, 2rem); line-height: 1.25; }
+.detail-record > * + * { margin-block-start: 12px; }
+.detail-record p { color: var(--muted); }
+.detail-media img, video.detail-media { border-radius: 8px; }
+.detail-media figcaption { margin-block-start: 6px; }
 
 .notes { margin-block-start: clamp(62px, 7vw, 100px); }
 .notes-nav {
@@ -353,6 +407,7 @@ section[id] { scroll-margin-block-start: 24px; }
   .hero-art { box-shadow: 4px 4px 0 #e9e9d8; }
   .section-header { align-items: flex-start; flex-direction: column; margin-block-end: 20px; }
   .project-grid, .notes-grid { grid-template-columns: 1fr; gap: 14px; }
+  .detail-intro { grid-template-columns: minmax(0, 1fr); }
   .contact-panel { flex-direction: column; align-items: flex-start; }
 }
 
